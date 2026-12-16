@@ -51,6 +51,18 @@ export const metadata: Metadata = {
     description: "Forward Deployed Engineer, AI Engineer, AI Agent Engineer, and Founder of MARSA Empower working on agentic AI, AI automation, RAG, and full-stack systems.",
     images: ["https://maryam-mumtaz.vercel.app/maryam.png"],
   },
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon", sizes: "any" },
+      { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
+      { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      { url: "/favicon.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
+    ],
+  },
   robots: {
     index: true,
     follow: true,

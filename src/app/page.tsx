@@ -18,20 +18,25 @@ export const metadata: Metadata = {
   },
 };
 
+const SITE_URL = "https://maryam-mumtaz.vercel.app";
+
 const profilePageJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "@id": "https://maryam-mumtaz.vercel.app/#profilepage",
-  "url": "https://maryam-mumtaz.vercel.app/",
-  "name": "Maryam Mumtaz | AI Engineer & Full-Stack Developer",
-  "about": {
-    "@id": "https://maryam-mumtaz.vercel.app/#person",
+  "@id": `${SITE_URL}/#profilepage`,
+  url: `${SITE_URL}/`,
+  name: "Maryam Mumtaz — Forward Deployed Engineer & AI Agent Engineer",
+  description:
+    "Profile of Maryam Mumtaz, Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer, and Co-Founder & CEO of MARSA Empower.",
+  inLanguage: "en",
+  about: {
+    "@id": `${SITE_URL}/#person`,
   },
-  "mainEntity": {
-    "@id": "https://maryam-mumtaz.vercel.app/#person",
+  mainEntity: {
+    "@id": `${SITE_URL}/#person`,
   },
-  "isPartOf": {
-    "@id": "https://maryam-mumtaz.vercel.app/#website",
+  isPartOf: {
+    "@id": `${SITE_URL}/#website`,
   },
 };
 

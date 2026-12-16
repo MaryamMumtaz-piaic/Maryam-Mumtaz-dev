@@ -116,8 +116,9 @@ Deploy to [Vercel](https://vercel.com) with one click:
 
 ## Author
 
-**Maryam Mumtaz**
-- LinkedIn: [maryam-mumtaz](https://www.linkedin.com/in/maryam-mumtaz-315358361/)
+**Maryam Mumtaz** — Forward Deployed Engineer, AI Agent Engineer & Full-Stack Developer · Co-Founder & CEO, MARSA Empower
+- Portfolio: [maryam-mumtaz.vercel.app](https://maryam-mumtaz.vercel.app/)
+- LinkedIn: [maryam-mumtaz-](https://www.linkedin.com/in/maryam-mumtaz-/)
 - GitHub: [MaryamMumtaz-piaic](https://github.com/MaryamMumtaz-piaic)
 - Email: maryamqureshimumtazm.a@gmail.com
 

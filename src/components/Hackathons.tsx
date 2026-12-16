@@ -53,7 +53,7 @@ export default function Hackathons() {
                   {hack.image ? (
                     <Image
                       src={hack.image}
-                      alt={hack.title}
+                      alt={`${hack.title} — ${hack.event} finalist project by Maryam Mumtaz`}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />

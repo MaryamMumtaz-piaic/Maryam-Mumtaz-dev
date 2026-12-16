@@ -7,49 +7,65 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
+const SITE_URL = "https://maryam-mumtaz.vercel.app";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://maryam-mumtaz.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Maryam Mumtaz | AI Engineer & Full-Stack Developer",
-    template: "%s | Maryam Mumtaz"
+    default: "Maryam Mumtaz — Forward Deployed Engineer & AI Agent Engineer",
+    template: "%s | Maryam Mumtaz",
   },
   description:
-    "Maryam Mumtaz is a Karachi-based Forward Deployed Engineer, AI Engineer, AI Agent Engineer, Full-Stack Developer, and Founder of MARSA Empower, working on agentic AI, AI automation, RAG, and production full-stack systems.",
+    "Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer in Karachi, Pakistan. Co-Founder & CEO of MARSA Empower. 500+ projects delivered, 50 live.",
   keywords: [
     "Maryam Mumtaz",
-    "Maryam Mumtaz AI Engineer",
-    "Maryam Mumtaz AI Agent Engineer",
-    "Maryam Mumtaz Full Stack Developer",
-    "AI Engineer Pakistan",
+    "Forward Deployed Engineer",
+    "Forward Deployed Engineer Pakistan",
+    "AI Agent Engineer",
     "AI Agent Engineer Pakistan",
+    "AI Engineer Karachi",
+    "Full Stack Developer Pakistan",
     "Agentic AI",
+    "Multi-Agent Systems",
     "AI Automation",
     "RAG",
+    "MCP",
     "MARSA Empower",
+    "Maryam Mumtaz Portfolio",
   ],
-  authors: [{ name: "Maryam Mumtaz" }],
+  authors: [{ name: "Maryam Mumtaz", url: SITE_URL }],
   creator: "Maryam Mumtaz",
+  publisher: "Maryam Mumtaz",
+  category: "technology",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    type: "website",
+    type: "profile",
     locale: "en_US",
-    url: "https://maryam-mumtaz.vercel.app/",
-    title: "Maryam Mumtaz | AI Engineer, AI Agent Engineer & Founder of MARSA Empower",
-    description: "Forward Deployed Engineer, AI Engineer, AI Agent Engineer, Full-Stack Developer, and Founder of MARSA Empower working on agentic AI, AI automation, RAG, and scalable digital products.",
+    url: `${SITE_URL}/`,
+    title: "Maryam Mumtaz — Forward Deployed Engineer & AI Agent Engineer",
+    description:
+      "Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer. Co-Founder & CEO of MARSA Empower. 500+ projects delivered, 50 systems live in production.",
     siteName: "Maryam Mumtaz Portfolio",
+    firstName: "Maryam",
+    lastName: "Mumtaz",
+    username: "MaryamMumtaz-piaic",
     images: [
       {
-        url: "https://maryam-mumtaz.vercel.app/maryam.png",
+        url: `${SITE_URL}/maryam.png`,
         width: 1254,
         height: 1254,
-        alt: "Maryam Mumtaz - AI Engineer and Full-Stack Developer",
+        alt: "Maryam Mumtaz, Forward Deployed Engineer and AI Agent Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maryam Mumtaz | AI Engineer & Full-Stack Developer",
-    description: "Forward Deployed Engineer, AI Engineer, AI Agent Engineer, and Founder of MARSA Empower working on agentic AI, AI automation, RAG, and full-stack systems.",
-    images: ["https://maryam-mumtaz.vercel.app/maryam.png"],
+    title: "Maryam Mumtaz — Forward Deployed Engineer & AI Agent Engineer",
+    description:
+      "Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer. Co-Founder & CEO of MARSA Empower. 500+ projects delivered, 50 live.",
+    images: [`${SITE_URL}/maryam.png`],
   },
   manifest: "/manifest.webmanifest",
   icons: {
@@ -66,21 +82,27 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
   verification: {
     google: "google1cbe55350aca6b54",
   },
 };
 
-
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const personId = "https://maryam-mumtaz.vercel.app/#person";
-  const organizationId = "https://marsaempower.com/#organization";
-  const websiteId = "https://maryam-mumtaz.vercel.app/#website";
+  const personId = `${SITE_URL}/#person`;
+  const organizationId = "https://www.marsaempower.com/#organization";
+  const websiteId = `${SITE_URL}/#website`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -88,65 +110,145 @@ export default function RootLayout({
       {
         "@type": "Person",
         "@id": personId,
-        "name": "Maryam Mumtaz",
-        "url": "https://maryam-mumtaz.vercel.app/",
-        "image": "https://maryam-mumtaz.vercel.app/maryam.png",
-        "email": "maryamqureshimumtazm.a@gmail.com",
-        "jobTitle": "Forward Deployed Engineer, AI Engineer, AI Agent Engineer, Full-Stack Developer, and Founder",
-        "description": "Forward Deployed Engineer, AI Engineer, AI Agent Engineer, and Full-Stack Developer from Karachi, Pakistan, working on agentic AI, AI automation, RAG, and intelligent full-stack systems. Founder of MARSA Empower.",
-        "sameAs": [
+        name: "Maryam Mumtaz",
+        url: `${SITE_URL}/`,
+        image: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/maryam.png`,
+          width: 1254,
+          height: 1254,
+        },
+        email: "maryamqureshimumtazm.a@gmail.com",
+        jobTitle:
+          "Forward Deployed Engineer, AI Agent Engineer & Full-Stack Developer",
+        description:
+          "Maryam Mumtaz is a Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer from Karachi, Pakistan, and the Co-Founder & CEO of MARSA Empower. She has delivered 500+ projects with 50 systems live in production, and has built 500+ AI agents, 100+ of them open source. Ranked #2 Forward Deployed Engineer in Pakistan in MARSA Empower's published team ranking.",
+        sameAs: [
           "https://github.com/MaryamMumtaz-piaic",
-          "https://linkedin.com/in/maryam-mumtaz-",
-          "https://www.instagram.com/maryammumtaz2810/",
-          "https://maryam-resume.vercel.app/"
+          "https://www.linkedin.com/in/maryam-mumtaz-",
+          "https://maryam-resume.vercel.app/",
+          "https://www.marsaempower.com/team",
         ],
-        "address": {
+        address: {
           "@type": "PostalAddress",
-          "addressLocality": "Karachi",
-          "addressRegion": "Sindh",
-          "addressCountry": "PK"
+          addressLocality: "Karachi",
+          addressRegion: "Sindh",
+          addressCountry: "PK",
         },
-        "worksFor": {
-          "@id": organizationId
+        worksFor: {
+          "@id": organizationId,
         },
-        "mainEntityOfPage": {
-          "@id": websiteId
+        alumniOf: [
+          {
+            "@type": "EducationalOrganization",
+            name: "PIAIC — Presidential Initiative for Artificial Intelligence and Computing",
+            url: "https://www.piaic.org/",
+          },
+          {
+            "@type": "EducationalOrganization",
+            name: "Government of Sindh VTC, Jacobline Sadder, Karachi",
+          },
+          {
+            "@type": "EducationalOrganization",
+            name: "Government Degree College for Women",
+          },
+        ],
+        hasCredential: [
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "Claude Code in Action",
+            credentialCategory: "certificate",
+            recognizedBy: { "@type": "Organization", name: "Anthropic" },
+            url: "https://verify.skilljar.com/c/vnisr68f3767",
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "Model Context Protocol: Advanced Topics",
+            credentialCategory: "certificate",
+            recognizedBy: { "@type": "Organization", name: "Anthropic" },
+            url: "https://verify.skilljar.com/c/3atanznvm4zr",
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "Introduction to Model Context Protocol",
+            credentialCategory: "certificate",
+            recognizedBy: { "@type": "Organization", name: "Anthropic" },
+            url: "https://verify.skilljar.com/c/scyu7pokq3nq",
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "AI Fluency: Framework & Foundations",
+            credentialCategory: "certificate",
+            recognizedBy: { "@type": "Organization", name: "Anthropic" },
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "Claude 101",
+            credentialCategory: "certificate",
+            recognizedBy: { "@type": "Organization", name: "Anthropic" },
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "Graphic Designer",
+            credentialCategory: "certificate",
+            recognizedBy: { "@type": "Organization", name: "JDC Free IT City" },
+          },
+        ],
+        mainEntityOfPage: {
+          "@id": websiteId,
         },
-        "knowsAbout": [
+        knowsAbout: [
+          "Forward Deployed Engineering",
           "Agentic AI",
           "AI agents",
+          "Multi-agent systems",
           "AI automation",
+          "Model Context Protocol",
           "RAG systems",
           "LLM applications",
+          "Prompt engineering",
           "Full-stack development",
-          "System design",
-          "Cloud-native applications"
-        ]
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker",
+          "Kubernetes",
+          "Cloud-native applications",
+        ],
       },
       {
         "@type": "Organization",
         "@id": organizationId,
-        "name": "MARSA Empower",
-        "url": "https://marsaempower.com",
-        "sameAs": [
-          "https://www.linkedin.com/company/marsa-empower"
+        name: "MARSA Empower",
+        url: "https://www.marsaempower.com/",
+        description:
+          "MARSA Empower is a women's health, safety and empowerment platform led by Co-Founder & CEO Maryam Mumtaz.",
+        sameAs: [
+          "https://www.linkedin.com/company/marsa-empower",
         ],
-        "founder": {
-          "@id": personId
-        }
+        founder: {
+          "@id": personId,
+        },
       },
       {
         "@type": "WebSite",
         "@id": websiteId,
-        "url": "https://maryam-mumtaz.vercel.app/",
-        "name": "Maryam Mumtaz Portfolio",
-        "description": "Portfolio of Maryam Mumtaz, AI Engineer, AI Agent Engineer, Full-Stack Developer, and Founder of MARSA Empower.",
-        "inLanguage": "en",
-        "publisher": {
-          "@id": organizationId
-        }
-      }
-    ]
+        url: `${SITE_URL}/`,
+        name: "Maryam Mumtaz Portfolio",
+        description:
+          "Portfolio of Maryam Mumtaz, Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer, and Co-Founder & CEO of MARSA Empower.",
+        inLanguage: "en",
+        publisher: {
+          "@id": personId,
+        },
+        about: {
+          "@id": personId,
+        },
+      },
+    ],
   };
 
   return (
@@ -163,5 +265,3 @@ export default function RootLayout({
     </html>
   );
 }
-
-

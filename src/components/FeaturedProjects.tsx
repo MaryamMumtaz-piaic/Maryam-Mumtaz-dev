@@ -29,7 +29,7 @@ function ProjectCard({
         <div className="h-36 relative overflow-hidden bg-gradient-to-br from-taupe-400 to-taupe-600">
           <Image
             src={project.image}
-            alt={project.title}
+            alt={`${project.title} — ${project.category} project by Maryam Mumtaz`}
             fill
             sizes="290px"
             className="object-cover group-hover:scale-105 transition-transform duration-500"

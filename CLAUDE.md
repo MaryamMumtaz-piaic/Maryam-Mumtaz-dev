@@ -2,20 +2,21 @@
 
 ## Personal Info
 - **Full Name:** Maryam Mumtaz
-- **Title:** Founder at Marsa Empower | Full Stack Developer & AI/Automation Engineer
-- **Tagline:** AI Agent Engineer & Full-Stack Developer based in Karachi, Sindh
-- **Bio:** I specialize in architecting Agentic Infrastructure with expertise in cloud-native systems and autonomous applications. Top hackathon participant with 50+ real-world projects delivered.
+- **Title:** Forward Deployed Engineer, AI Agent Engineer & Full-Stack Developer | Co-Founder & CEO, MARSA Empower
+- **Tagline:** Forward Deployed Engineer · AI Agent Engineer · Co-Founder & CEO, MARSA Empower
+- **Bio:** Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer from Karachi, Pakistan, and Co-Founder & CEO of MARSA Empower. 500+ projects delivered with 50 systems live in production, and 500+ AI agents built (100+ open source).
 - **Email:** maryamqureshimumtazm.a@gmail.com
-- **Location:** West Karachi, Sindh, Pakistan
+- **Location:** Karachi, Sindh, Pakistan
 - **Status:** Available for Hire
-- **Portfolio:** https://maryam-piaic.vercel.app/
-- **Resume PDF:** /Maryam.pdf
+- **Portfolio:** https://maryam-mumtaz.vercel.app/
+- **Resume PDF:** /maryam mumtaz.pdf
 - **Web Resume:** https://maryam-resume.vercel.app/
-- **LinkedIn:** https://www.linkedin.com/in/maryam-mumtaz-315358361/
+- **LinkedIn:** https://www.linkedin.com/in/maryam-mumtaz-/
 - **GitHub:** https://github.com/MaryamMumtaz-piaic
+- **Company:** https://www.marsaempower.com/
 
 ## Summary (from LinkedIn)
-I'm Maryam Mumtaz, an AI Engineer and Full-Stack Developer from Karachi, Pakistan. I design and deliver intelligent automation workflows, agentic AI systems, scalable web platforms, and both code-based and no-code solutions (like n8n) that solve complex challenges and drive digital transformation.
+I'm Maryam Mumtaz, a Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer from Karachi, Pakistan, and Co-Founder & CEO of MARSA Empower. I design and deliver intelligent automation workflows, agentic AI systems, scalable web platforms, and both code-based and no-code solutions (like n8n) that solve complex challenges and drive digital transformation.
 
 Core Focus Areas:
 - Agentic & Robotic AI: Autonomous decision-making, workflow automation, adaptive AI agents
@@ -31,9 +32,10 @@ Technical Expertise:
 Engineering intelligence into every system, one line of code at a time.
 
 ## Certifications
-- DIT (Diploma Information Technology)
-- Graphic Designer
-- PIAIC (Agentic & Robotic AI Engineer - In Process)
+- DIT (Diploma in Information Technology) — Govt. of Sindh VTC (Feb 2023 - Sep 2024)
+- Graphic Designer — JDC Free IT City
+- Anthropic (2026): Claude Code in Action · Model Context Protocol: Advanced Topics · Introduction to Model Context Protocol · AI Fluency: Framework & Foundations · Claude 101
+- PIAIC (Agentic & Robotic AI Engineer — In Process)
 
 ## Skills with Proficiency
 
@@ -85,22 +87,19 @@ Engineering intelligence into every system, one line of code at a time.
 
 ## Experience
 
-### Marsa Empower — Founder
+### MARSA Empower — Co-Founder & CEO
 **January 2026 - Present** | Karachi Division
-Founded Marsa Empower with a clear vision to create a digital platform that empowers individuals, ideas, and communities. Provides value-driven content, meaningful engagement, and opportunities for growth in the digital space.
+Co-founded MARSA Empower — a women's health, safety and empowerment platform. Provides value-driven content, meaningful engagement, and opportunities for growth in the digital space. Leads as CEO while owning product architecture, design system and production code.
 Responsibilities: Vision & strategic direction, platform development, brand building, community growth, long-term innovation.
 
-### Freelance — Full Stack Developer
+### Freelance — Full-Stack Developer & Designer
 **January 2025 - Present** | Self-employed
-
-### Self-employed — Web Developer & Graphic Designer
-**April 2025 - Present**
+Independent practice delivering AI agents, automation systems and full-stack platforms for private clients, alongside open-source work.
 
 ## Education
-- **PIAIC** — Agentic & Robotic AI Engineer (April 2025 - October 2026) - In Process
+- **PIAIC** — Agentic & Robotic AI Engineer (April 2025 - Present) - In Process
 - **Govt of Sindh VTC Jacobline Sadder Karachi** — DIT, IT (Feb 2023 - Sep 2024)
 - **Govt. Degree College for Women** — Intermediate, Engineering (April 2021 - Nov 2023)
-- **PIAIC** — Additional certification (2025)
 
 ## Projects
 
@@ -125,23 +124,25 @@ Responsibilities: Vision & strategic direction, platform development, brand buil
 - Tech: Docusaurus, RAG, Python, Cloud Native
 - Live: https://ai-native-book-iota.vercel.app/
 
-### 5. AI Intelligence Agent
-- 550+ agents ecosystem built using MCP protocols, focused on autonomous execution
-- Tech: MCP, OpenAI SDK, LangChain, n8n
+### 5. AI Agents Portfolio — 500+ Agents
+- 500+ AI agents built across client work, private projects and open source — 100+ released openly in the 30DaysOfAI-Agents collection
+- Tech: Python, OpenAI SDK, LangChain, LangGraph, CrewAI, MCP, FastAPI
+- GitHub: https://github.com/MaryamMumtaz-piaic/30DaysOfAI-Agents
 
 ### 6. Inventory Enterprise
 - Real-time inventory with barcode scanning and multi-vendor supplier management
 - Tech: PostgreSQL, React, Node.js, Prisma
 
-## Hackathons (Eventon Series)
-1. **Hackathon I:** Physical AI Textbook — https://ai-native-book-iota.vercel.app/
-2. **Hackathon II:** Evolution of Todo — https://todo-app-sigma-hazel-46.vercel.app/
-3. **Hackathon III:** LearnFlow AI Platform — https://frontend-rho-seven-ssq2gwtp54.vercel.app/
+## Hackathons (Eventon Series — Finalist in all three)
+1. **Hackathon I:** Physical AI Textbook — Finalist — https://ai-native-book-iota.vercel.app/
+2. **Hackathon II:** Evolution of Todo — Finalist — https://todo-app-sigma-hazel-46.vercel.app/
+3. **Hackathon III:** LearnFlow AI Platform — Finalist — https://frontend-rho-seven-ssq2gwtp54.vercel.app/
 
-## Key Achievement
-- 90%+ reduction in token usage through optimized execution patterns
-- 50+ real-world projects delivered
-- 550+ AI agents built
+## Key Achievements
+- 500+ projects delivered, 50 systems live in production
+- 500+ AI agents built (100+ open source)
+- Finalist in all three Eventon Hackathons
+- Ranked #2 Forward Deployed Engineer in Pakistan in MARSA Empower's published team ranking (always attribute to MARSA Empower's published team ranking)
 
 ## Portfolio Tech Stack (for building this site)
 - Next.js 15, App Router

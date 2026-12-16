@@ -25,7 +25,7 @@ export default function ProjectsPage() {
               All Projects
             </h1>
             <p className="text-taupe-600 mt-1">
-              A collection of my work and contributions
+              AI agents, multi-agent platforms, RAG systems and full-stack products — part of 500+ projects delivered, 50 live in production
             </p>
           </div>
         </div>
@@ -43,7 +43,7 @@ export default function ProjectsPage() {
                 {project.image ? (
                   <Image
                     src={project.image}
-                    alt={project.title}
+                    alt={`${project.title} — ${project.category} project by Maryam Mumtaz`}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-110 transition-transform duration-500"

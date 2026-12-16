@@ -92,7 +92,7 @@ export default function Footer() {
             <span className="text-taupe-600">Mumtaz</span>
           </h2>
           <p className="text-[11px] font-bold text-taupe-500 uppercase tracking-[0.2em] relative z-10">
-            Full Stack Developer &amp; AI Engineer
+            Forward Deployed Engineer · AI Agent Engineer · Full-Stack Developer
           </p>
           <div className="flex items-center gap-1.5 text-xs font-semibold text-taupe-400 uppercase tracking-widest mt-1 relative z-10">
             <FiMapPin size={11} />

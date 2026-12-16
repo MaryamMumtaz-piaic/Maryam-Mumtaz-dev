@@ -7,10 +7,10 @@ import { useEffect, useState } from "react";
 import HeroStats from "./HeroStats";
 
 const roles = [
-  "AI Engineer",
+  "Forward Deployed Engineer",
+  "AI Agent Engineer",
   "Full-Stack Developer",
-  "Agentic AI Specialist",
-  "Automation Engineer",
+  "Co-Founder & CEO, MARSA Empower",
 ];
 
 function useTypingEffect(words: string[], typingSpeed = 100, deletingSpeed = 60, pauseDuration = 1800) {
@@ -187,7 +187,7 @@ export default function Hero() {
                 <div className="w-full h-full rounded-full overflow-hidden bg-sand-100">
                   <Image
                     src="/maryam.png"
-                    alt="Maryam Mumtaz"
+                    alt="Maryam Mumtaz, Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer"
                     width={400}
                     height={400}
                     priority

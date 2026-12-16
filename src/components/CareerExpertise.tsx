@@ -60,7 +60,7 @@ const journey = [
   },
   {
     year: "2025",
-    event: "Launched freelance practice as a Full-Stack Developer, delivering production web applications",
+    event: "Launched independent practice as a Full-Stack Developer — now 500+ projects delivered with 50 systems live in production",
   },
   {
     year: "2025",
@@ -68,7 +68,7 @@ const journey = [
   },
   {
     year: "2026",
-    event: "Founded Marsa Empower — an AI-driven digital platform empowering communities with knowledge",
+    event: "Co-founded MARSA Empower — a women's health, safety and empowerment platform; leads it as CEO while owning architecture, design system and production code",
   },
   {
     year: "Now",

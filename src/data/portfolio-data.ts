@@ -1,20 +1,34 @@
 export const personalInfo = {
   name: "Maryam Mumtaz",
-  title: "AI Engineer & Full-Stack Developer",
-  tagline: "AI Engineer & Full-Stack Developer | Founder, Marsa Empower",
+  title: "Forward Deployed Engineer, AI Agent Engineer & Full-Stack Developer",
+  role: "Co-Founder & CEO, MARSA Empower",
+  tagline:
+    "Forward Deployed Engineer · AI Agent Engineer · Co-Founder & CEO, MARSA Empower",
   location: "Karachi, Sindh, Pakistan",
   email: "maryamqureshimumtazm.a@gmail.com",
   status: "Available for Hire",
   portfolio: "https://maryam-mumtaz.vercel.app/",
   resume: "https://maryam-resume.vercel.app/",
-  linkedin: "https://linkedin.com/in/maryam-mumtaz-",
+  linkedin: "https://www.linkedin.com/in/maryam-mumtaz-",
   github: "https://github.com/MaryamMumtaz-piaic",
-  bio: "I build intelligent AI agents, autonomous workflows, scalable full-stack platforms, and AI-powered automation systems. Founder of Marsa Empower, working across agentic AI, MCP, RAG, and cloud-native engineering.",
+  company: "https://www.marsaempower.com/",
+  // Always attributed — never stated as an independent fact.
+  ranking:
+    "Ranked #2 Forward Deployed Engineer in Pakistan in MARSA Empower's published team ranking",
+  bio: "I build intelligent AI agents, autonomous workflows, scalable full-stack platforms, and AI-powered automation systems. Co-Founder & CEO of MARSA Empower, working across agentic AI, MCP, RAG, and cloud-native engineering.",
   summary:
-    "I'm Maryam Mumtaz, an AI Engineer and Full-Stack Developer from Karachi, Pakistan, and the founder of Marsa Empower. I design and ship agentic AI systems, multi-agent architectures, and AI-powered automation — combining Python and FastAPI on the backend with Next.js and TypeScript on the frontend, and connecting it all through MCP, RAG, and workflow automation with n8n.",
+    "I'm Maryam Mumtaz, a Forward Deployed Engineer, AI Agent Engineer and Full-Stack Developer from Karachi, Pakistan, and the Co-Founder & CEO of MARSA Empower. I design and ship agentic AI systems, multi-agent architectures and AI-powered automation — combining Python and FastAPI on the backend with Next.js and TypeScript on the frontend, and connecting it all through MCP, RAG and workflow automation with n8n.",
   availability:
     "Always open to full-time opportunities, freelance projects, consulting, and strategic partnerships.",
   motto: "Engineering intelligence into every system, one line of code at a time.",
+  delivery: {
+    projectsDelivered: "500+",
+    systemsLive: "50",
+    agentsBuilt: "500+",
+    agentsOpenSource: "100+",
+    hackathonFinals: "3",
+    experienceSince: "2025",
+  },
 };
 
 export const coreFocusAreas = [
@@ -40,15 +54,15 @@ export const coreFocusAreas = [
 
 export const experience = [
   {
-    company: "Marsa Empower",
-    role: "Founder",
+    company: "MARSA Empower",
+    role: "Co-Founder & CEO",
     period: "January 2026 - Present",
     location: "Karachi, Pakistan",
     description:
-      "Founded Marsa Empower to build a digital platform that empowers individuals, ideas, and communities through AI-driven content and engagement.",
+      "Co-founded MARSA Empower, a women's health, safety and empowerment platform, and leads it as CEO while still owning product architecture, UI/UX direction and significant parts of the engineering surface.",
     responsibilities: [
-      "Vision and strategic direction",
-      "Platform development and digital presence",
+      "Vision, strategy and product definition",
+      "Platform architecture, design system and production code",
       "Brand building and positioning",
       "Community growth and engagement",
       "Long-term innovation and expansion strategy",
@@ -56,30 +70,17 @@ export const experience = [
   },
   {
     company: "Freelance",
-    role: "Full Stack Developer",
+    role: "Full-Stack Developer & Designer",
     period: "January 2025 - Present",
-    location: "Self-employed",
+    location: "Self-employed · Karachi, Pakistan",
     description:
-      "Delivering custom web applications, AI agents, and automation workflows for clients.",
+      "Independent practice delivering AI agents, automation systems and full-stack platforms for private clients, alongside open-source work. 500+ projects delivered, with 50 systems live in production.",
     responsibilities: [
-      "Building web applications with Next.js & React",
-      "Developing AI-powered automation workflows",
+      "Building web applications with Next.js, React and TypeScript",
+      "Engineering AI agents and multi-agent systems",
+      "Developing AI-powered automation workflows with n8n",
       "Client consultation and project scoping",
-      "End-to-end development from design to deployment",
-    ],
-  },
-  {
-    company: "Self-employed",
-    role: "Web Developer & Graphic Designer",
-    period: "April 2025 - Present",
-    location: "Karachi",
-    description:
-      "Building web experiences and visual identities for businesses and individuals.",
-    responsibilities: [
-      "Responsive website development",
-      "UI/UX design with Figma & Canva",
-      "Brand identity and logo design",
-      "Graphic design for digital marketing",
+      "End-to-end delivery from design to deployment",
     ],
   },
 ];
@@ -228,9 +229,9 @@ export const projects: Project[] = [
   },
   {
     slug: "ai-agents-portfolio",
-    title: "AI Agents Portfolio — 100+ Agents",
+    title: "AI Agents Portfolio — 500+ Agents",
     description:
-      "An ongoing agent engineering practice of 100+ completed AI agents, spanning single intelligent agents, multi-agent crews, and enterprise AI platforms.",
+      "An ongoing agent engineering practice of 500+ AI agents built across client work, private projects and open source — spanning single intelligent agents, multi-agent crews and enterprise AI platforms. Over 100 of them are published openly.",
     tech: ["Python", "OpenAI SDK", "LangChain", "LangGraph", "CrewAI", "MCP", "FastAPI"],
     github: "https://github.com/MaryamMumtaz-piaic/30DaysOfAI-Agents",
     live: "",
@@ -238,7 +239,7 @@ export const projects: Project[] = [
     featured: true,
     category: "Agentic AI",
     highlights: [
-      "100+ AI agents completed across research, automation, and analysis domains",
+      "500+ AI agents built in total, with 100+ released as open source",
       "Phase 1 — intelligent single agents for research, debugging, and triage",
       "Phase 2 — multi-agent crews coordinating specialists in parallel and in sequence",
       "Phase 3 — enterprise platforms with RAG, billing, and multi-tenancy",
@@ -254,7 +255,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-26-enterprise-workflow-automation`,
     live: "",
     image: "/Day 26.png",
-    featured: true,
+    featured: false,
     category: "Enterprise AI",
     highlights: [
       "Visual node-based workflow builder using the Canvas API",
@@ -273,7 +274,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-29-ai-saas-platform`,
     live: "",
     image: "/Day 29.png",
-    featured: true,
+    featured: false,
     category: "AI SaaS",
     highlights: [
       "Full auth system with Google and GitHub OAuth",
@@ -311,7 +312,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-22-ai-powered-crm`,
     live: "",
     image: "/Day 22.png",
-    featured: true,
+    featured: false,
     category: "Enterprise AI",
     highlights: [
       "AI lead scoring from 0–100 with behavior analysis",
@@ -330,7 +331,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-23-realtime-ai-trading-dashboard`,
     live: "",
     image: "/Day 23.png",
-    featured: true,
+    featured: false,
     category: "Enterprise AI",
     highlights: [
       "Four-agent analysis system for technical, fundamental, sentiment, and synthesis workflows",
@@ -349,7 +350,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-24-autonomous-brand-manager`,
     live: "",
     image: "/Day 24.png",
-    featured: true,
+    featured: false,
     category: "Enterprise AI",
     highlights: [
       "Six-agent brand management system named Aurelia",
@@ -368,7 +369,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-25-ai-security-operations-center`,
     live: "",
     image: "/Day 25.png",
-    featured: true,
+    featured: false,
     category: "Enterprise AI",
     highlights: [
       "Passive scanning using DNS, RDAP, TLS, HTTP headers, CT logs, Wikidata, and IP geolocation",
@@ -387,7 +388,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-27-ai-learning-management-system`,
     live: "",
     image: "/day 27.png",
-    featured: true,
+    featured: false,
     category: "Enterprise AI",
     highlights: [
       "Generates course structure from uploaded learning materials",
@@ -406,7 +407,7 @@ export const projects: Project[] = [
     github: `${AGENTS_REPO}/phase-3-enterprise-ai-platforms/day-28-agentic-api-marketplace`,
     live: "",
     image: "/Day 28.png",
-    featured: true,
+    featured: false,
     category: "AI SaaS",
     highlights: [
       "Marketplace for listing and selling AI agent APIs",
@@ -481,7 +482,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic",
     live: "https://ai-native-book-iota.vercel.app/",
     image: "/images/physical Ai.png",
-    featured: true,
+    featured: false,
     category: "RAG",
     highlights: [
       "Custom RAG agents answering questions grounded in the textbook",
@@ -499,7 +500,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic",
     live: "https://todo-app-sigma-hazel-46.vercel.app/",
     image: "/images/Todo-app.png",
-    featured: true,
+    featured: false,
     category: "AI & Agents",
     highlights: [
       "Spec-driven development from CLI through to cloud deployment",
@@ -517,7 +518,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/SlideGeneratorAgent",
     live: "",
     image: "/slide generator agent.PNG",
-    featured: true,
+    featured: false,
     category: "AI Automation",
     highlights: [
       "Topic-to-deck generation targeting 20–22 slides with 3–5 bullets each",
@@ -555,7 +556,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/CustomPromptAgent",
     live: "",
     image: "/cudtom promt agent.png",
-    featured: true,
+    featured: false,
     category: "AI Automation",
     highlights: [
       "Six structured inputs: role, task, tone, format, audience, context",
@@ -574,7 +575,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/Maryam-E-Commerce",
     live: "",
     image: "/Maryam-shop.png",
-    featured: true,
+    featured: false,
     category: "Full Stack",
     highlights: [
       "Full shopping flow: catalog, search, sorting, cart, and wishlist",
@@ -594,7 +595,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/E-commerce-Website",
     live: "https://e-commerce-website-liart-two.vercel.app/",
     image: "/images/e-commerce.PNG",
-    featured: true,
+    featured: false,
     category: "Full Stack",
     highlights: [
       "Product catalog managed through Sanity CMS",
@@ -629,7 +630,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/menucraft",
     live: "",
     image: "/menu-card.PNG",
-    featured: true,
+    featured: false,
     category: "AI Automation",
     highlights: [
       "Design professional menus for restaurants, cafés, hotels, and bakeries in minutes",
@@ -647,7 +648,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ultron-knowledge-rag",
     live: "",
     image: "/ultron-rag.png",
-    featured: true,
+    featured: false,
     category: "RAG",
     highlights: [
       "Add a website URL or upload a document as the knowledge source",
@@ -665,7 +666,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/foodflow",
     live: "",
     image: "/foodflow.png",
-    featured: true,
+    featured: false,
     category: "Agentic AI",
     highlights: [
       "Unified platform for customers, restaurants, delivery riders, and administrators",
@@ -683,7 +684,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-home-intelligence-hub",
     live: "",
     image: "/ai-home-intelligence-hub.png",
-    featured: true,
+    featured: false,
     category: "Agentic AI",
     highlights: [
       "Digital home model spanning rooms, furniture, appliances, lifestyle, energy, and safety",
@@ -701,7 +702,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-wedding-designer",
     live: "",
     image: "/ai-wedding.png",
-    featured: true,
+    featured: false,
     category: "Agentic AI",
     highlights: [
       "AI agents build a full wedding plan from style, culture, location, guests, and budget",
@@ -719,7 +720,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-restaurant-intelligence-platform",
     live: "",
     image: "/ai-resturent.PNG",
-    featured: true,
+    featured: false,
     category: "Agentic AI",
     highlights: [
       "AI-driven dining recommendations personalized to the diner",
@@ -736,7 +737,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-home-renovation-planner",
     live: "",
     image: "/ai-home-renovation.png",
-    featured: true,
+    featured: false,
     category: "Agentic AI",
     highlights: [
       "Full renovation plan from a described room, goals, budget, and style",
@@ -754,7 +755,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-seo-strategist-platform",
     live: "",
     image: "/ai-seo.png",
-    featured: true,
+    featured: false,
     category: "Agentic AI",
     highlights: [
       "Crawls a site and runs results through a pipeline of specialized AI agents",
@@ -772,7 +773,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-travel-planner-platform",
     live: "",
     image: "/ai-travel-planner.png",
-    featured: true,
+    featured: false,
     category: "Agentic AI",
     highlights: [
       "Matches real local hotels and activities to the destination and budget",
@@ -790,7 +791,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-recipe-agent",
     live: "",
     image: "/ai-recipe-platform.png",
-    featured: true,
+    featured: false,
     category: "AI Automation",
     highlights: [
       "Curated library of 30 recipes spanning 16 world cuisines",
@@ -808,7 +809,7 @@ export const projects: Project[] = [
     github: "https://github.com/MaryamMumtaz-piaic/ai-job-hunter",
     live: "",
     image: "/ai-job-hunter.png",
-    featured: true,
+    featured: false,
     category: "AI Automation",
     highlights: [
       "Upload a resume and set job preferences to match curated opportunities",
@@ -828,7 +829,7 @@ export const hackathons = [
     tech: ["Docusaurus", "RAG", "Python", "Cloud Native"],
     live: "https://ai-native-book-iota.vercel.app/",
     image: "/images/physical Ai.png",
-    achievement: "Participant",
+    achievement: "Finalist",
   },
   {
     title: "Evolution of Todo",
@@ -838,7 +839,7 @@ export const hackathons = [
     tech: ["OpenAI", "Next.js", "Dapr", "Kubernetes"],
     live: "https://todo-app-sigma-hazel-46.vercel.app/",
     image: "/images/Todo-app.png",
-    achievement: "Participant",
+    achievement: "Finalist",
   },
   {
     title: "LearnFlow AI",
@@ -848,7 +849,7 @@ export const hackathons = [
     tech: ["Kafka", "Next.js 15", "Goose AI", "Dapr"],
     live: "https://frontend-rho-seven-ssq2gwtp54.vercel.app/",
     image: "/images/learnflow-app.PNG",
-    achievement: "Participant",
+    achievement: "Finalist",
   },
 ];
 
@@ -929,6 +930,11 @@ export const skillCategories = [
 
 export const faqs = [
   {
+    question: "What is a Forward Deployed Engineer?",
+    answer:
+      "A Forward Deployed Engineer is embedded with the client and owns delivery end to end — discovery, product definition, design, build, deploy and measurement — instead of handing code to another team. My work runs the same way: I stay accountable for the system after launch.",
+  },
+  {
     question: "What services do you offer?",
     answer:
       "I build AI agents and multi-agent systems, AI-powered automation workflows (code and no-code with n8n), and full-stack web platforms with Next.js and FastAPI. I also take on consulting for teams adopting agentic AI.",
@@ -949,9 +955,14 @@ export const faqs = [
       "I start by clarifying requirements and constraints, then plan the architecture, build iteratively with regular checkpoints, and ship with CI/CD so changes stay safe to deploy.",
   },
   {
-    question: "What is your experience with AI agents?",
+    question: "How many AI agents have you built?",
     answer:
-      "I completed a 30-day agent engineering program spanning single intelligent agents, multi-agent systems, and enterprise AI platforms — including a multi-tenant RAG platform, a visual workflow automation builder, and a command center that orchestrates all 29 preceding agents.",
+      "500+ AI agents in total, across client work, private projects and open source. Over 100 of them are published openly in the 30DaysOfAI-Agents collection; the rest are private client and personal systems.",
+  },
+  {
+    question: "What is your delivery record?",
+    answer:
+      "500+ projects delivered, with 50 systems live in production. The live systems are the meaningful number: they need working authentication, databases, scheduled jobs and monitoring, and someone who answers when they break.",
   },
   {
     question: "Do you offer support after delivery?",
@@ -961,14 +972,16 @@ export const faqs = [
 ];
 
 export const heroStats = [
-  { value: "100+", label: "Projects Built" },
-  { value: "30+", label: "Projects Live" },
-  { value: "20+", label: "Projects Sold" },
+  { value: "500+", label: "Projects Delivered" },
+  { value: "50", label: "Live Systems" },
+  { value: "3", label: "Hackathon Finals" },
 ];
 
 export const achievements = [
-  { label: "AI Agents Built", value: "100+" },
-  { label: "Portfolio Projects", value: "35" },
+  { label: "Projects Delivered", value: "500+" },
+  { label: "Live Systems", value: "50" },
+  { label: "AI Agents Built", value: "500+" },
+  { label: "Open Source Agents", value: "100+" },
+  { label: "Hackathon Finals", value: "3" },
   { label: "Anthropic Certifications", value: "5" },
-  { label: "Hackathons", value: "3" },
 ];

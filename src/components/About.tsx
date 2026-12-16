@@ -40,7 +40,7 @@ export default function About() {
               <div className="w-72 h-72 sm:w-80 sm:h-80 rounded-3xl overflow-hidden border-4 border-white shadow-2xl shadow-taupe-900/15 relative z-10">
                 <Image
                   src="/maryam.png"
-                  alt="Maryam Mumtaz"
+                  alt="Maryam Mumtaz, AI Agent Engineer and Full-Stack Developer in Karachi"
                   width={320}
                   height={320}
                   className="w-full h-full object-cover"

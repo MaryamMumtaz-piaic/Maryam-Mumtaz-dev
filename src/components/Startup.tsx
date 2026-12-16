@@ -44,10 +44,10 @@ export default function Startup() {
           className="text-center mb-10"
         >
           <span className="inline-block px-3 py-1 bg-white border border-taupe-200 text-taupe-700 text-xs font-semibold rounded-full uppercase tracking-wider">
-            Founder & Startup
+            Co-Founder &amp; Startup
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-taupe-900">
-            Building <span className="text-taupe-600">Marsa Empower</span>
+            Building <span className="text-taupe-600">MARSA Empower</span>
           </h2>
           <div className="mt-4 w-16 h-1 bg-gradient-to-r from-taupe-300 to-taupe-600 mx-auto rounded-full" />
         </motion.div>
@@ -69,13 +69,13 @@ export default function Startup() {
               </span>
             </div>
 
-            <p className="text-xs text-taupe-700 font-semibold uppercase tracking-wider mb-1">Founder & CEO</p>
+            <p className="text-xs text-taupe-700 font-semibold uppercase tracking-wider mb-1">Co-Founder &amp; CEO</p>
             <h3 className="text-xl md:text-2xl font-bold text-taupe-900 leading-tight mb-3">
               Empowering individuals, ideas & <span className="text-taupe-600">communities</span>
             </h3>
 
             <p className="text-sm text-taupe-700 leading-relaxed mb-5">
-              A digital platform that provides value-driven content, meaningful engagement, and growth opportunities — connecting people with knowledge and purpose.
+              A women's health, safety and empowerment platform that provides value-driven content, meaningful engagement, and growth opportunities — connecting people with knowledge and purpose.
             </p>
 
             {/* Responsibilities - inline compact */}
@@ -107,11 +107,11 @@ export default function Startup() {
               <div className="absolute top-0 right-0 w-24 h-24 rounded-full bg-white/5 -translate-y-1/2 translate-x-1/2" />
               <div className="relative flex items-center gap-3">
                 <div className="w-12 h-12 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center border border-white/20 overflow-hidden flex-shrink-0">
-                  <Image src="/images/marsa logo.png" alt="Marsa Empower (Mersa Empower) Logo" width={40} height={40} className="object-contain" />
+                  <Image src="/images/marsa logo.png" alt="MARSA Empower logo" width={40} height={40} className="object-contain" />
                 </div>
 
                 <div>
-                  <h4 className="text-lg font-bold">Marsa Empower</h4>
+                  <h4 className="text-lg font-bold">MARSA Empower</h4>
                   <p className="text-sand-300 text-xs">Digital Empowerment Platform</p>
                 </div>
               </div>
